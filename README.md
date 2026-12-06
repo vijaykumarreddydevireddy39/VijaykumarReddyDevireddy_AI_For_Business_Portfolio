@@ -37,4 +37,4 @@ Generative AI tools were used as learning companions during the completion of my
 
 ## Link to the Project Notebooks:<br>
 
-[Explore Vijaykumar Reddy Devireddy's Applied AI Course Projects](https://drive.google.com/drive/folders/1N92EqNaTBPn3hHZPmHys-5ohvmjARzff?usp=sharing)
+[Vijaykumar Reddy Applied AI Course Projects](https://drive.google.com/drive/folders/1N92EqNaTBPn3hHZPmHys-5ohvmjARzff?usp=sharing)
