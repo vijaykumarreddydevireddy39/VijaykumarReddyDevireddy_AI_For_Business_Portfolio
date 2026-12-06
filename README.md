@@ -1,0 +1,2 @@
+# VijaykumarReddyDevireddy_AI_For_Business_Portfolio
+Applied Artificial Intelligence Portfolio: Exploring Data-Driven Models and Intelligent Business Applications
